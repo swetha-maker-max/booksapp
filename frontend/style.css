@@ -1,0 +1,142 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(120deg, #89f7fe, #66a6ff);
+  background-size: 400% 400%;
+  animation: gradientBG 10s infinite alternate;
+}
+
+@keyframes gradientBG {
+  0% { background-position: left; }
+  100% { background-position: right; }
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  padding: 15px;
+}
+
+.navbar input {
+  padding: 8px;
+  border-radius: 20px;
+  border: none;
+}
+
+.navbar button {
+  padding: 8px 15px;
+  border-radius: 20px;
+  border: none;
+  background: orange;
+  color: white;
+  cursor: pointer;
+}
+
+.cart {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Banner */
+.banner {
+  text-align: center;
+  padding: 60px;
+  color: white;
+  animation: fadeIn 2s;
+}
+
+.banner h1 {
+  font-size: 40px;
+}
+
+/* Sections */
+.section {
+  text-align: center;
+  color: white;
+}
+
+/* Book Cards */
+.book-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.book {
+  background: rgba(255,255,255,0.8);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 15px;
+  margin: 15px;
+  width: 180px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  transition: 0.3s;
+  animation: fadeIn 1s;
+}
+
+.book:hover {
+  transform: scale(1.08);
+}
+
+.book img {
+  width: 120px;
+  height: 160px;
+}
+
+button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 20px;
+  background: #ff7a18;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ffb347;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  margin-top: 30px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.book-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.book {
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+  margin: 15px;
+  width: 180px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+.book:hover {
+  transform: scale(1.05);
+}
+
+.book img {
+  width: 120px;
+  height: 160px;
+}
